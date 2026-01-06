@@ -74,7 +74,6 @@ The app uses Groq's Llama 3.1 model (free tier) with a carefully crafted system 
 
 The user's input, relationship context, and tone preference are all factored into the rewriting process.
 
-## License
-
-MIT
+## check it out at
+[Too honest](https://too-honest-ai.vercel.app/)
 
